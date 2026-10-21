@@ -15,23 +15,24 @@
    - Open NazarRakho.apk again and install
    - Go back and turn "Scan apps with Play Protect" **on** again
 3. **If you see "App scan recommended" (Google Play Protect):** tap **Scan app**. It only sends the Nazar Rakho app file to Google to check. None of your data is sent. The install continues after a few seconds.
-4. **Unlock restricted settings** (Android 13 and newer block SMS and Accessibility for downloaded apps):
-   **Settings → Apps → Nazar Rakho → ⋮ (top right) → Allow restricted settings**
-5. **Open Nazar Rakho, sign in with Google** (one tap), and set a 4-digit passcode.
-6. **Follow the setup.** It asks for each permission one at a time, and opens the right Settings page for you when Android needs a switch flipped:
-   - **Pause Play Protect:** so it doesn't interrupt setup. The app opens the page; switch off "Scan apps with Play Protect" and tap **Pause** (it turns itself back on the next day)
+4. **Open Nazar Rakho, sign in with Google** (one tap), and set a 4-digit passcode.
+5. **Follow the setup (5 steps, about 2 minutes).** Nazar Rakho opens each page for you and tells you exactly what to tap:
+   - **Pause Play Protect:** tap **⚙** (top right) → switch off "Scan apps with Play Protect" → **Pause** (it turns itself back on the next day)
+   - **Payment prompt:** Android locks this for downloaded apps, so the first time it's three quick screens: tap the grey **Nazar Rakho payment prompt** → **Close**; then **⋮ → Allow restricted settings** (Nazar Rakho opens the page); then switch it **on**. It only sees *which* app and screen are open, never what's on screen.
    - **Read SMS:** how Nazar Rakho spots payments
-   - **Notifications:** a reminder if the reason bar is ever hidden
-   - **Display over other apps:** the "what was it for?" bar
-   - **Accessibility → Nazar Rakho payment prompt:** pops the bar up the moment a UPI app opens (it only sees *which* app is open, never what's on screen)
+   - **Notifications:** a reminder if a payment still needs a reason
    - **Run in background:** so Android doesn't close Nazar Rakho
    On Xiaomi, Redmi, Poco, Oppo, Vivo, Realme or OnePlus, also turn on **Autostart** for Nazar Rakho (App info).
 
 Done. At the end of setup Nazar Rakho offers to bring in your past spends from SMS already on your phone. Missed a step? Tap your **profile picture** (top right) → **Payment detection**.
 
+## When you pay
+
+The moment the UPI PIN screen opens in any UPI app, Nazar Rakho covers it and asks what the payment is for. Type a reason and tap **Save and pay**. Paying a credit card bill or moving money to yourself? Tap **Don't count this as an expense**. Changed your mind? **Cancel** takes you back to the app.
+
 ## Updates
 
-Nazar Rakho tells you when there's a new version (**"New Nazar Rakho version → Update"** on the Home screen). Tap **Update**. The first time, Android asks you to allow Nazar Rakho to install updates; turn that on once. If Play Protect asks to scan it, tap **Scan app**. Your data stays exactly as it is.
+Every time you open Nazar Rakho it checks for a new version and shows **"New version available"**. Tap **Download & install**. The first time, Android asks you to allow Nazar Rakho to install updates; turn that on once. If Play Protect asks to scan it, tap **Scan app**. Your data stays exactly as it is.
 
 ## Privacy
 
